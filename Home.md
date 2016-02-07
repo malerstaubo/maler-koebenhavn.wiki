@@ -1,6 +1,6 @@
 # Velkommen til Maler Staubo på Github.
 
-Der findes to former for tilbud: den pris du får på papiret til at begynde med, og den ekstraregning du står med, hvis noget går galt. Fx hvis malerarbejdet er ufærdigt, fordi det skal have flere omgange end først antaget.
+Der findes to former for [maler tilbud](http://www.malerstaubo.dk): den pris du får på papiret til at begynde med, og den ekstraregning du står med, hvis noget går galt. Fx hvis malerarbejdet er ufærdigt, fordi det skal have flere omgange end først antaget.
 
 Og hvis der er noget, der slår hårdt på pengepungen, er det uforudsete ekstraudgifter. Udgifter, du ikke havde regnet med. Så gør hver eneste hundredlap ekstra, du skal hive op af lommen ondt helt ind i sjælen. Tænk blot, hvor frustrerende det er, når kassen i supermarkedet ikke er opdateret med det tilbud, du havde set, så du bliver nødt til at trække tov med den arme teenage-kasseekspedient. Det er ikke sjovt, hverken for dig eller ekspedienten.
 
