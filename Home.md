@@ -9,6 +9,7 @@ Derfor gør vi alt, hvad vi kan for at undgå den slags! Alle vores tilbud er fx
 <div itemscope itemtype="http://schema.org/LocalBusiness">
   <h1><span itemprop="name">Malerfirmaet Staubo</span></h1>
   <span itemprop="description"> Malerfirmaet Staubo ApS er drevet og ejet af malermester Christian Staubo Hansen og ligger i Øster Farimagsgade på Østerbro.</span>
+</br></br>
   <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
     <span itemprop="streetAddress">Øster Farimagsgade 16 B</span>
     <span itemprop="addressLocality">2100 København Ø</span>,
