@@ -13,7 +13,7 @@ Det er dog meget sjældent, det er nødvendigt at male flere gange end nødvendi
   <h5><span itemprop="description"> Malerfirmaet Staubo ApS er drevet og ejet af malermester Christian Staubo Hansen og ligger i Øster Farimagsgade på Østerbro.</span></h5>
 </br></br>
   <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
-    <span itemprop="streetAddress">Øster Farimagsgade 16 B</span></br>
+    <span itemprop="streetAddress">Øster Farimagsgade 16 B</span></br></br>
     <span itemprop="addressLocality">2100 København Ø</span>,
   </div>
   Telefon: <span itemprop="telephone">28 30 78 50</span>
