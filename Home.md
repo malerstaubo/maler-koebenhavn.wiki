@@ -6,23 +6,17 @@ Og hvis der er noget, der slår hårdt på pengepungen, er det uforudsete ekstra
 
 Derfor gør vi alt, hvad vi kan for at undgå den slags! Alle vores tilbud er fx baseret på ‘fuld dækning’. Det betyder, at du ikke skal bekymre dig om en ubehagelig ekstraregning, hvis malingen ikke dækker første eller anden gang, som det oprindelige tilbud lød på. Så maler vi nemlig glædeligt tredje, fjerde og femte gang, hvis det er dét, der skal til for at få malingen til at sidde.
 
-<script type="application/ld+json">
-{
-  "@context": "http://schema.org",
-  "@type": "Person",
-  "name": "John Doe",
-  "jobTitle": "Graduate research assistant",
-  "affiliation": "University of Dreams",
-  "additionalName": "Johnny",
-  "url": "http://www.example.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "1234 Peach Drive",
-    "addressLocality": "Wonderland",
-    "addressRegion": "Georgia"
-  }
-}
-</script>
+<div itemscope itemtype="http://schema.org/LocalBusiness">
+  <h1><span itemprop="name">Beachwalk Beachwear & Giftware</span></h1>
+  <span itemprop="description"> A superb collection of fine gifts and clothing
+  to accent your stay in Mexico Beach.</span>
+  <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+    <span itemprop="streetAddress">3102 Highway 98</span>
+    <span itemprop="addressLocality">Mexico Beach</span>,
+    <span itemprop="addressRegion">FL</span>
+  </div>
+  Phone: <span itemprop="telephone">850-648-4200</span>
+</div>
 
 <p><iframe width="560" height="315" src="https://www.youtube.com/embed/IdMlk6AYhmY" frameborder="0" allowfullscreen></iframe></p>
 
