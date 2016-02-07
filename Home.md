@@ -6,7 +6,7 @@ Og hvis der er noget, der slår hårdt på pengepungen, er det uforudsete ekstra
 
 Derfor gør vi alt, hvad vi kan for at undgå den slags! Alle vores tilbud er fx baseret på ‘fuld dækning’. Det betyder, at du ikke skal bekymre dig om en ubehagelig ekstraregning, hvis malingen ikke dækker første eller anden gang, som det oprindelige tilbud lød på. Så maler vi nemlig glædeligt tredje, fjerde og femte gang, hvis det er dét, der skal til for at få malingen til at sidde.
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/IdMlk6AYhmY" frameborder="0" allowfullscreen></iframe>`
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/IdMlk6AYhmY" frameborder="0" allowfullscreen></iframe></p>
 
 Det er dog meget sjældent, det er nødvendigt at male flere gange end nødvendigt. Vores efterhånden mange år i branchen har gjort os ret godt i stand til at vurdere, hvor mange gange en overflade skal have. Derfor aflægger vi altid dit hjem eller din virksomhed et besøg, før vi giver et tilbud.
 
