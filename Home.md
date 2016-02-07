@@ -1,4 +1,4 @@
-Velkommen til Maler Staubo på Github.
+# Velkommen til Maler Staubo på Github.
 
 Der findes to former for tilbud: den pris du får på papiret til at begynde med, og den ekstraregning du står med, hvis noget går galt. Fx hvis malerarbejdet er ufærdigt, fordi det skal have flere omgange end først antaget.
 
@@ -8,14 +8,24 @@ Derfor gør vi alt, hvad vi kan for at undgå den slags! Alle vores tilbud er fx
 
 Det er dog meget sjældent, det er nødvendigt at male flere gange end nødvendigt. Vores efterhånden mange år i branchen har gjort os ret godt i stand til at vurdere, hvor mange gange en overflade skal have. Derfor aflægger vi altid dit hjem eller din virksomhed et besøg, før vi giver et tilbud.
 
-http://www.yelp.dk/biz/malerfirmaet-staubo-aps-k%C3%B8benhavn-2
-http://www.degulesider.dk/f/malerfirmaet-staubo-aps:108609600/2100-k%C3%B8benhavn+%C3%B8
-https://dk.trustpilot.com/review/www.malerstaubo.dk
-https://twitter.com/maler_staubo
-http://www.krak.dk/f/malerfirmaet-staubo-aps:108609600/2100-k%C3%B8benhavn+%C3%B8
-https://www.crunchbase.com/organization/malerfirmaet-staubo
-http://malerkoebenhavn.tumblr.com/
-http://da.gravatar.com/malerkoebenhavn
-http://malerkoebenhavn.blogspot.dk/
-https://drive.google.com/open?id=0B6W0v9mqJFUyQm0tbEhYYk5oblk
+## Gode resurcer
 
+* http://www.yelp.dk/biz/malerfirmaet-staubo-aps-k%C3%B8benhavn-2
+
+* http://www.degulesider.dk/f/malerfirmaet-staubo-aps:108609600/2100-k%C3%B8benhavn+%C3%B8
+
+* https://dk.trustpilot.com/review/www.malerstaubo.dk
+
+* https://twitter.com/maler_staubo
+
+* http://www.krak.dk/f/malerfirmaet-staubo-aps:108609600/2100-k%C3%B8benhavn+%C3%B8
+
+* https://www.crunchbase.com/organization/malerfirmaet-staubo
+
+* http://malerkoebenhavn.tumblr.com/
+
+* http://da.gravatar.com/malerkoebenhavn
+
+* http://malerkoebenhavn.blogspot.dk/
+
+* https://drive.google.com/open?id=0B6W0v9mqJFUyQm0tbEhYYk5oblk
