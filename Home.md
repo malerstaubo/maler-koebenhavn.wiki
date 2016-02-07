@@ -6,9 +6,11 @@ Og hvis der er noget, der slår hårdt på pengepungen, er det uforudsete ekstra
 
 Derfor gør vi alt, hvad vi kan for at undgå den slags! Alle vores tilbud er fx baseret på ‘fuld dækning’. Det betyder, at du ikke skal bekymre dig om en ubehagelig ekstraregning, hvis malingen ikke dækker første eller anden gang, som det oprindelige tilbud lød på. Så maler vi nemlig glædeligt tredje, fjerde og femte gang, hvis det er dét, der skal til for at få malingen til at sidde.
 
+Det er dog meget sjældent, det er nødvendigt at male flere gange end nødvendigt. Vores efterhånden mange år i branchen har gjort os ret godt i stand til at vurdere, hvor mange gange en overflade skal have. Derfor aflægger vi altid dit hjem eller din virksomhed et besøg, før vi giver et tilbud.
+
 <div itemscope itemtype="http://schema.org/LocalBusiness">
   <h1><span itemprop="name">Malerfirmaet Staubo</span></h1>
-  <span itemprop="description"> Malerfirmaet Staubo ApS er drevet og ejet af malermester Christian Staubo Hansen og ligger i Øster Farimagsgade på Østerbro.</span>
+  <h5><span itemprop="description"> Malerfirmaet Staubo ApS er drevet og ejet af malermester Christian Staubo Hansen og ligger i Øster Farimagsgade på Østerbro.</span></h5>
 </br></br>
   <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
     <span itemprop="streetAddress">Øster Farimagsgade 16 B</span>
@@ -17,9 +19,6 @@ Derfor gør vi alt, hvad vi kan for at undgå den slags! Alle vores tilbud er fx
   Telefon: <span itemprop="telephone">28 30 78 50</span>
 </div>
 
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/IdMlk6AYhmY" frameborder="0" allowfullscreen></iframe></p>
-
-Det er dog meget sjældent, det er nødvendigt at male flere gange end nødvendigt. Vores efterhånden mange år i branchen har gjort os ret godt i stand til at vurdere, hvor mange gange en overflade skal have. Derfor aflægger vi altid dit hjem eller din virksomhed et besøg, før vi giver et tilbud.
 
 ## Gode resurcer
 
