@@ -4,6 +4,8 @@ Der findes to former for [maler tilbud](http://www.malerstaubo.dk): den pris du 
 
 Og hvis der er noget, der slår hårdt på pengepungen, er det uforudsete ekstraudgifter. Udgifter, du ikke havde regnet med. Så gør hver eneste hundredlap ekstra, du skal hive op af lommen ondt helt ind i sjælen. Tænk blot, hvor frustrerende det er, når kassen i supermarkedet ikke er opdateret med det tilbud, du havde set, så du bliver nødt til at trække tov med den arme teenage-kasseekspedient. Det er ikke sjovt, hverken for dig eller ekspedienten.
 
+![Maler](https://commons.wikimedia.org/wiki/File:Maler_koebenhavn.jpg)
+
 Derfor gør vi alt, hvad vi kan for at undgå den slags! Alle vores tilbud er fx baseret på ‘fuld dækning’. Det betyder, at du ikke skal bekymre dig om en ubehagelig ekstraregning, hvis malingen ikke dækker første eller anden gang, som det oprindelige tilbud lød på. Så maler vi nemlig glædeligt tredje, fjerde og femte gang, hvis det er dét, der skal til for at få malingen til at sidde.
 
 Det er dog meget sjældent, det er nødvendigt at male flere gange end nødvendigt. Vores efterhånden mange år i branchen har gjort os ret godt i stand til at vurdere, hvor mange gange en overflade skal have. Derfor aflægger vi altid dit hjem eller din virksomhed et besøg, før vi giver et tilbud.
